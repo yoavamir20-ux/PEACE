@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ZenLock" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/oled_black</item>
+        <item name="android:colorBackground">@color/oled_black</item>
+        <item name="android:statusBarColor">@color/oled_black</item>
+        <item name="android:navigationBarColor">@color/oled_black</item>
+        <item name="colorPrimary">#6E6E6E</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSurface">#0D0D0D</item>
+        <item name="colorOnSurface">#B8B8B8</item>
+    </style>
+</resources>

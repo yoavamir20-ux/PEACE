@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#000000</color>
+    <color name="text_primary">#BDBDBD</color>
+    <color name="text_dim">#787878</color>
+    <color name="text_faint">#484848</color>
+</resources>

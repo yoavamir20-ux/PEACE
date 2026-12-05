@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oled_black">#000000</color>
+    <color name="surface_dark">#0D0D0D</color>
+    <color name="border_subtle">#242424</color>
+    <color name="text_primary">#B8B8B8</color>
+    <color name="text_dim">#787878</color>
+    <color name="text_faint">#4A4A4A</color>
+    <color name="status_ok">#4CAF50</color>
+    <color name="status_missing">#CF6679</color>
+    <color name="accent_warn">#B05252</color>
+</resources>
