@@ -1,0 +1,40 @@
+name: Build Peace & Notes APKs
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Setup Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build both APKs
+        run: gradle :lockapp:assembleDebug :notesapp:assembleDebug --no-daemon --stacktrace
+
+      - name: Collect APKs
+        run: |
+          mkdir -p output
+          cp lockapp/build/outputs/apk/debug/lockapp-debug.apk output/Peace.apk
+          cp notesapp/build/outputs/apk/debug/notesapp-debug.apk output/Notes.apk
+
+      - name: Upload APKs
+        uses: actions/upload-artifact@v4
+        with:
+          name: Peace-and-Notes-APKs
+          path: output/*.apk
